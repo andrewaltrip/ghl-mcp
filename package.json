@@ -1,0 +1,15 @@
+{
+  "name": "ghl-mcp",
+  "version": "2.0.0",
+  "description": "GoHighLevel MCP Server — HTTP transport for Cowork/Claude",
+  "main": "ghl-mcp.js",
+  "scripts": {
+    "start": "node ghl-mcp.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.10.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
